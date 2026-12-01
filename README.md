@@ -13,6 +13,7 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/shivambhardwaj06/DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0144-binary-tree-preorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/shivambhardwaj06/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/shivambhardwaj06/DSA/tree/master/0222-count-complete-tree-nodes) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/shivambhardwaj06/DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -25,6 +26,7 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/shivambhardwaj06/DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0144-binary-tree-preorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/shivambhardwaj06/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/shivambhardwaj06/DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/shivambhardwaj06/DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -44,6 +46,7 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/shivambhardwaj06/DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0144-binary-tree-preorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/shivambhardwaj06/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/shivambhardwaj06/DSA/tree/master/0222-count-complete-tree-nodes) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/shivambhardwaj06/DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -106,6 +109,7 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/shivambhardwaj06/DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0144-binary-tree-preorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 ## Simulation
 |  |
 | ------- |
