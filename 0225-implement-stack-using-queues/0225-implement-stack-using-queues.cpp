@@ -4,29 +4,31 @@ public:
     queue<int> q2;
     MyStack() {}
     void push(int x) {
-        if (q1.empty()) {
+        if (!q1.empty()) {
             q1.push(x);
-            while (!q2.empty()) {
-                int y = q2.front();
-                q2.pop();
-                q1.push(y);
-            }
         } else {
             q2.push(x);
-            while (!q1.empty()) {
-                int y = q1.front();
-                q1.pop();
-                q2.push(y);
-            }
         }
     }
 
     int pop() {
         int val;
         if (!q1.empty()) {
+            int n = q1.size();
+            for(int i = 0 ; i<n-1 ; i++){
+                val = q1.front();
+                q2.push(val);
+                q1.pop();
+            }
             val = q1.front();
             q1.pop();
         } else {
+            int n = q2.size();
+            for(int i = 0 ; i<n-1 ; i++){
+                val = q2.front();
+                q1.push(val);
+                q2.pop();
+            }
             val = q2.front();
             q2.pop();
         }
@@ -34,11 +36,23 @@ public:
     }
 
     int top() {
+        int val;
         if (!q1.empty()) {
-            return q1.front();
+            int n = q1.size();
+            for(int i = 0 ; i<n ; i++){
+                val = q1.front();
+                q2.push(val);
+                q1.pop();
+            }
         } else {
-            return q2.front();
+            int n = q2.size();
+            for(int i = 0 ; i<n ; i++){
+                val = q2.front();
+                q1.push(val);
+                q2.pop();
+            }
         }
+        return val;
     }
 
     bool empty() {
