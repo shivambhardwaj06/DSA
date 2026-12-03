@@ -77,6 +77,7 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/shivambhardwaj06/DSA/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/shivambhardwaj06/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/shivambhardwaj06/DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shivambhardwaj06/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
@@ -112,6 +113,7 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/shivambhardwaj06/DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0225-implement-stack-using-queues](https://github.com/shivambhardwaj06/DSA/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/shivambhardwaj06/DSA/tree/master/0232-implement-queue-using-stacks) |
 ## Simulation
 |  |
 | ------- |
@@ -133,4 +135,5 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/shivambhardwaj06/DSA/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/shivambhardwaj06/DSA/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
