@@ -109,6 +109,7 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/shivambhardwaj06/DSA/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/shivambhardwaj06/DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0144-binary-tree-preorder-traversal) |
@@ -130,10 +131,15 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/shivambhardwaj06/DSA/tree/master/0020-valid-parentheses) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/shivambhardwaj06/DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Queue
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/shivambhardwaj06/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/shivambhardwaj06/DSA/tree/master/0232-implement-queue-using-stacks) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/shivambhardwaj06/DSA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
