@@ -68,6 +68,7 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0496-next-greater-element-i](https://github.com/shivambhardwaj06/DSA/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/shivambhardwaj06/DSA/tree/master/0503-next-greater-element-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shivambhardwaj06/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 ## Math
 |  |
@@ -118,6 +119,7 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 | [0225-implement-stack-using-queues](https://github.com/shivambhardwaj06/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/shivambhardwaj06/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/shivambhardwaj06/DSA/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/shivambhardwaj06/DSA/tree/master/0503-next-greater-element-ii) |
 ## Simulation
 |  |
 | ------- |
@@ -149,4 +151,5 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/shivambhardwaj06/DSA/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/shivambhardwaj06/DSA/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
