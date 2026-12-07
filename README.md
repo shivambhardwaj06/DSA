@@ -69,6 +69,7 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0496-next-greater-element-i](https://github.com/shivambhardwaj06/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/shivambhardwaj06/DSA/tree/master/0503-next-greater-element-ii) |
+| [0735-asteroid-collision](https://github.com/shivambhardwaj06/DSA/tree/master/0735-asteroid-collision) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shivambhardwaj06/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 ## Math
 |  |
@@ -120,9 +121,11 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 | [0232-implement-queue-using-stacks](https://github.com/shivambhardwaj06/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/shivambhardwaj06/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/shivambhardwaj06/DSA/tree/master/0503-next-greater-element-ii) |
+| [0735-asteroid-collision](https://github.com/shivambhardwaj06/DSA/tree/master/0735-asteroid-collision) |
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/shivambhardwaj06/DSA/tree/master/0735-asteroid-collision) |
 | [3360-stone-removal-game](https://github.com/shivambhardwaj06/DSA/tree/master/3360-stone-removal-game) |
 ## Binary Search Tree
 |  |
