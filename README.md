@@ -70,6 +70,7 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 | [0496-next-greater-element-i](https://github.com/shivambhardwaj06/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/shivambhardwaj06/DSA/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/shivambhardwaj06/DSA/tree/master/0735-asteroid-collision) |
+| [0907-sum-of-subarray-minimums](https://github.com/shivambhardwaj06/DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shivambhardwaj06/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 ## Math
 |  |
@@ -122,6 +123,7 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 | [0496-next-greater-element-i](https://github.com/shivambhardwaj06/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/shivambhardwaj06/DSA/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/shivambhardwaj06/DSA/tree/master/0735-asteroid-collision) |
+| [0907-sum-of-subarray-minimums](https://github.com/shivambhardwaj06/DSA/tree/master/0907-sum-of-subarray-minimums) |
 ## Simulation
 |  |
 | ------- |
@@ -155,4 +157,9 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 | ------- |
 | [0496-next-greater-element-i](https://github.com/shivambhardwaj06/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/shivambhardwaj06/DSA/tree/master/0503-next-greater-element-ii) |
+| [0907-sum-of-subarray-minimums](https://github.com/shivambhardwaj06/DSA/tree/master/0907-sum-of-subarray-minimums) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0907-sum-of-subarray-minimums](https://github.com/shivambhardwaj06/DSA/tree/master/0907-sum-of-subarray-minimums) |
 <!---LeetCode Topics End-->
