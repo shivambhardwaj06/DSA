@@ -65,6 +65,7 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/shivambhardwaj06/DSA/tree/master/0001-two-sum) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0496-next-greater-element-i](https://github.com/shivambhardwaj06/DSA/tree/master/0496-next-greater-element-i) |
@@ -95,6 +96,7 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/shivambhardwaj06/DSA/tree/master/0001-two-sum) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0496-next-greater-element-i](https://github.com/shivambhardwaj06/DSA/tree/master/0496-next-greater-element-i) |
