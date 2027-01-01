@@ -66,6 +66,7 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shivambhardwaj06/DSA/tree/master/0001-two-sum) |
+| [0053-maximum-subarray](https://github.com/shivambhardwaj06/DSA/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0169-majority-element](https://github.com/shivambhardwaj06/DSA/tree/master/0169-majority-element) |
@@ -140,6 +141,7 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/shivambhardwaj06/DSA/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0169-majority-element](https://github.com/shivambhardwaj06/DSA/tree/master/0169-majority-element) |
@@ -166,6 +168,7 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/shivambhardwaj06/DSA/tree/master/0053-maximum-subarray) |
 | [0907-sum-of-subarray-minimums](https://github.com/shivambhardwaj06/DSA/tree/master/0907-sum-of-subarray-minimums) |
 ## Sorting
 |  |
