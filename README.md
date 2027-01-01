@@ -70,6 +70,7 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0169-majority-element](https://github.com/shivambhardwaj06/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/shivambhardwaj06/DSA/tree/master/0229-majority-element-ii) |
 | [0496-next-greater-element-i](https://github.com/shivambhardwaj06/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/shivambhardwaj06/DSA/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/shivambhardwaj06/DSA/tree/master/0735-asteroid-collision) |
@@ -102,6 +103,7 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0169-majority-element](https://github.com/shivambhardwaj06/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/shivambhardwaj06/DSA/tree/master/0229-majority-element-ii) |
 | [0496-next-greater-element-i](https://github.com/shivambhardwaj06/DSA/tree/master/0496-next-greater-element-i) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/shivambhardwaj06/DSA/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 ## Binary Search
@@ -174,12 +176,15 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/shivambhardwaj06/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/shivambhardwaj06/DSA/tree/master/0229-majority-element-ii) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/shivambhardwaj06/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/shivambhardwaj06/DSA/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/shivambhardwaj06/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/shivambhardwaj06/DSA/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
