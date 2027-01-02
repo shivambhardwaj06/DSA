@@ -67,6 +67,7 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 | ------- |
 | [0001-two-sum](https://github.com/shivambhardwaj06/DSA/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/shivambhardwaj06/DSA/tree/master/0053-maximum-subarray) |
+| [0075-sort-colors](https://github.com/shivambhardwaj06/DSA/tree/master/0075-sort-colors) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shivambhardwaj06/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0169-majority-element](https://github.com/shivambhardwaj06/DSA/tree/master/0169-majority-element) |
@@ -175,6 +176,7 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/shivambhardwaj06/DSA/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/shivambhardwaj06/DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/shivambhardwaj06/DSA/tree/master/0229-majority-element-ii) |
 ## Counting
@@ -187,4 +189,16 @@ This repository documents my DSA learning journey through LeetCode. Each solutio
 | ------- |
 | [0169-majority-element](https://github.com/shivambhardwaj06/DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/shivambhardwaj06/DSA/tree/master/0229-majority-element-ii) |
+## Two Pointers
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/shivambhardwaj06/DSA/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/shivambhardwaj06/DSA/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/shivambhardwaj06/DSA/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
